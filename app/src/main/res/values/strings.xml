@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Study Planner</string>
+    <string name="app_subtitle">VIT Pune · CS-AI</string>
+    <string name="filter_all">All</string>
+    <string name="filter_pending">Pending</string>
+    <string name="filter_overdue">Overdue</string>
+    <string name="filter_done">Done</string>
+    <string name="add_task">Add Task</string>
+    <string name="edit_task">Edit Task</string>
+    <string name="about_title">About Study Planner</string>
+    <string name="about_message">Student Study Planner v1.0\n\nAuthor: Buck · CS-AI, First Year · VIT Pune\n\nTasks are stored offline on your device in tasks.json and sorted automatically by due date.\n\nTap any task to edit it, check the box to mark it complete, or use the trash icon to delete it.</string>
+    <string name="delete_task_cd">Delete task</string>
+    <string name="about_cd">About app</string>
+    <string name="pick_date_cd">Pick due date</string>
+    <string name="empty_all">No study tasks yet.\nTap + Add Task to get started.</string>
+    <string name="empty_filter">No tasks match this filter.</string>
+</resources>
